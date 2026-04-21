@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1400" viewBox="0 0 900 1400" fill="none">
+  <rect width="900" height="1400" fill="#111111"/>
+  <rect x="28" y="28" width="844" height="1344" stroke="#F5F5F5" stroke-opacity=".18"/>
+  <path d="M140 1080L420 840L580 940L760 700V1400H140V1080Z" fill="#F5F5F5" fill-opacity=".08"/>
+  <text x="70" y="110" fill="#F5F5F5" fill-opacity=".78" font-family="'Space Mono', monospace" font-size="26">REEL / VERTICAL MP4</text>
+</svg>

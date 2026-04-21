@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1400" viewBox="0 0 900 1400" fill="none">
+  <rect width="900" height="1400" fill="#EDEDED"/>
+  <rect x="28" y="28" width="844" height="1344" stroke="#111111"/>
+  <rect x="112" y="180" width="676" height="920" fill="#111111"/>
+  <text x="120" y="118" fill="#111111" font-family="'Space Mono', monospace" font-size="26">GIF / BTS / LOOP</text>
+  <text x="190" y="650" fill="#F5F5F5" font-family="'Space Mono', monospace" font-size="40">Replace with your GIF</text>
+</svg>
